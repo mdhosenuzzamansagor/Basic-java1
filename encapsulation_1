@@ -1,0 +1,23 @@
+class Programmer {
+    private String name;
+
+    // Getter method
+    public String getName() {
+        return name;
+    }
+
+    // Setter method
+    public void setName(String newName) {
+        name = newName;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Programmer p = new Programmer();
+
+        p.setName("sagor");
+
+        System.out.println(p.getName());
+    }
+}
